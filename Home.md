@@ -12,4 +12,6 @@ Common Error Messages:
  - ffmpeg not found -> ffmpeg can be added to repl packages in the repl.nix file with `pkgs.ffmpeg` ([source](https://replit.com/talk/ask/Installing-FFmpeg/28721))
  - asyncio loop already running -> pretty sure replit error can be solved with `import nest_asyncio` and `nest_asyncio.apply()` [source](https://replit.com/talk/ask/Fixed-with-nest-asyncio-packagehttp/146186/562792)
 
+2024-01-20 
+Pytest mocking https://www.youtube.com/watch?v=ClAdw7ZJf5E This video was helpful in understanding where to mock and how to mock the return value
 
